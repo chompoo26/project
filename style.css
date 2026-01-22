@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    }
+
+body {
+    background-color: whitesmoke;
+    }
+
+.header {
+    display: flex;
+    background-color: skyblue;
+    width: 100%;                 
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 20px 90px;
+   
+}
+
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    }
+
+.nav {
+    display: flex;
+    align-items: center;
+}
+
+.nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color:black;
+    font-weight: 600;
+    }
+
+.nav a:hover {
+    color: lightseagreen;
+    }
+
+.hero {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    gap: 250px;                
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    line-height: 1.3;
+    }
+
+.hero-text span {
+    color: lightseagreen;
+    }
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 28px;
+    background-color: lightskyblue;
+    color: black;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    }
+
+.btn:hover {
+    background-color: lightskyblue;
+    }
+
+.hero-image img {
+    width: 400px;
+    height: 400px;          /* เพิ่ม */
+    border-radius: 50%;
+    object-fit: cover;      /* สำคัญมาก */
+    margin-top: 80px;
+}
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 80px 5% 0;
+    }
+
+   .header {
+    padding: 10px 0%;
+    flex-direction: column;
+    gap: 10px;
+    }
+
+    .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    }
+
+    .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 10px 0;   
+    gap: 10px;        
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+   .hero-img img {
+    width: 380px;
+    }
+
+    .about-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    #about img,
+    #skills img {
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+        display: block;
+    }
+
+    table {
+        font-size: 0.9rem;
+    }
+
+    .work-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    footer {
+        padding: 30px 10px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .nav {
+        display: flex;
+        flex-wrap: nowrap;     
+        justify-content: center;
+    }
+
+    .nav a {
+        font-size: 0.9rem;    
+        margin: 0 5px;        
+        white-space: nowrap;   
+    }
+}
+

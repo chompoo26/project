@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:whitesmoke;
+}
+
+.header{
+    background:skyblue;
+    padding:20px 60px;
+    display:flex;
+    justify-content:space-between; 
+    align-items:center;           
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+.nav{
+    display:flex;
+    flex-wrap:nowrap;              
+}
+
+.nav a{
+    text-decoration:none;
+    color:black;
+    margin-left:25px;
+    font-weight:600;
+}
+
+.contact{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.contact h1{
+    font-size:36px;
+    color:lightseagreen;
+    margin-bottom:10px;
+}
+
+.contact .line{
+    width:50px;
+    height:4px;
+    background:lawngreen;
+    margin:0 auto 40px;
+}
+
+.contact-form{
+    max-width:600px;
+    margin:0 auto;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:20px;
+    border:1px solid black;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.contact-form textarea{
+    height:140px;
+    resize:none;
+}
+
+.contact-form button{
+    width:100%;
+    padding:15px;
+    background:skyblue;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.footer{
+    background:skyblue;
+    padding:40px 20px;
+    text-align:center;
+    margin-top:80px;
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px;
+}
+
+    .nav a {
+        margin: 0 10px;
+        font-size: 0.9rem;
+}
+
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+}
+
+   .about-image img {
+        width: 280px;
+}
+        }
+</style>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">Chomphunut</div>
+    <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="education.html">Education</a>
+        <a href="work.html">Work</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="contact">
+    <h1>Contact</h1>
+    <div class="line"></div>
+
+    <form class="contact-form">
+        <input type="text" placeholder="Name">
+        <input type="email" placeholder="Email">
+        <textarea placeholder="Message"></textarea>
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+<footer class="footer">
+    <p>© Chomphunut. All rights reserved</p>
+</footer>
+
+</body>
+</html>

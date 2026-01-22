@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Skills</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+body{
+    background:whitesmoke;
+    color:black;
+}
+
+.header{
+    background:skyblue;
+    padding:20px 40px;   
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap: nowrap;  
+}
+
+.logo{
+    font-size:26px;
+    font-weight:bold;
+}
+
+.nav{
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.nav a{
+    margin-left:25px;
+    text-decoration:none;
+    color:black;
+    font-weight:600;
+}
+
+.nav a:hover{
+    color:lightseagreen;
+}
+
+.skills-section{
+    padding:40px 10%;
+}
+
+.skills-title{
+    text-align:center;
+    font-size:36px;
+    color:lightseagreen;
+    margin-bottom:10px;
+}
+
+.skills-underline{
+    width:60px;
+    height:4px;
+    background:greenyellow;
+    margin:0 auto 60px;
+}
+
+.skills-container{
+    display:flex;
+    align-items:center;
+    gap:60px;
+}
+
+.skills-left{
+    flex:1;
+}
+
+.skills-left h2{
+    font-size:28px;
+    margin-bottom:15px;
+}
+
+.skills-left p{
+    color:gray;
+    margin-bottom:8px;   
+    line-height:1.4;    
+}
+
+.skill-heading{
+    font-weight:700;     
+    color:black;
+    margin-bottom:6px; 
+}
+
+.skill-box{
+    background:white;
+    border-radius:15px;
+    padding:15px 20px;
+    margin-bottom:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+.skill-top{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:10px;
+    font-weight:bold;
+}
+
+.skill-bar{
+    width:100%;
+    height:6px;
+    background:whitesmoke;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.skill-fill{
+    height:100%;
+    background:lightskyblue;
+    border-radius:10px;
+}
+
+.skills-right{
+    flex:1;
+}
+
+.skills-right img{
+    width:85%;         
+    max-width:450px;    
+    border-radius:20px;
+    display:block;
+    margin:0 auto;    
+}
+
+@media (max-width:768px){
+
+    .header{
+        flex-direction:column;
+        gap:10px;
+        padding:15px 20px;
+    }
+
+    .nav{
+        display:flex;
+        flex-wrap:nowrap;
+    }
+
+    .nav a{
+        margin:0 8px;
+        font-size:0.9rem;
+        white-space:nowrap;
+    }
+
+    .skills-container{
+        flex-direction:column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">Chomphunut</div>
+    <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="education.html">Education</a>
+        <a href="work.html">Work</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="skills-section">
+
+    <h1 class="skills-title">Skills</h1>
+    <div class="skills-underline"></div>
+
+    <div class="skills-container">
+
+        <div class="skills-left">
+            <h2>Professional Skills</h2>
+            <p class="skill-heading">Hard Skills</p>
+            <p>Basic coding skills, information technology fundamentals, technology tools, basic photography skills.</p>
+            <p class="skill-heading">Soft Skills</p>
+            <p>Polite, calm, responsible, eager to learn, open to feedback, teamwork, time management.</p>
+
+            <div class="skill-box">
+                <div class="skill-top">
+                    <span>UX / UI</span>
+                    <span>65%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-fill" style="width:65%"></div>
+                </div>
+            </div>
+
+            <div class="skill-box">
+                <div class="skill-top">
+                    <span>CSS</span>
+                    <span>50%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-fill" style="width:50%"></div>
+                </div>
+            </div>
+
+            <div class="skill-box">
+                <div class="skill-top">
+                    <span>Adaptability</span>
+                    <span>70%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-fill" style="width:70%"></div>
+                </div>
+            </div>
+
+            <div class="skill-box">
+                <div class="skill-top">
+                    <span>Teamwork</span>
+                    <span>85%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-fill" style="width:85%"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="skills-right">
+            <img src="image10.jpg" alt="Skills Image">
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>
+

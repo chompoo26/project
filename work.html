@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Work | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+body{
+    background:whitesmoke;
+    color:black;
+}
+
+.header{
+    background:skyblue;
+    padding:20px 40px;   
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap: nowrap;  
+}
+
+.logo{
+    font-size:26px;
+    font-weight:bold;
+}
+
+.nav{
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.nav a{
+    margin-left:25px;
+    text-decoration:none;
+    color:black;
+    font-weight:600;
+}
+
+.nav a:hover{
+    text-decoration:underline;
+}
+
+.section-title{
+    text-align:center;
+    margin:70px 0 50px;
+}
+
+.section-title h1{
+    font-size:44px;
+    color:lightseagreen;
+}
+
+.section-title .line{
+    width:70px;
+    height:4px;
+    background:lawngreen;
+    margin:14px auto 0;
+    border-radius:10px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap:30px;
+    padding:0 70px 90px;
+}
+
+.card{
+    background:white;
+    border-radius:18px;
+    padding:28px;
+    box-shadow:0 12px 30px rgba(0,0,0,0.12);
+    transition:0.3s ease;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(0,0,0,0.18);
+}
+
+.card span{
+    font-size:14px;
+    color:grey;
+}
+
+.card h3{
+    margin:14px 0 6px;
+    font-size:22px;
+}
+
+.card h4{
+    font-size:15px;
+    color:grey;
+    margin-bottom:18px;
+}
+
+.links{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.links a{
+    padding:8px 16px;
+    border-radius:20px;
+    background:lightseagreen;
+    color:white;
+    text-decoration:none;
+    font-size:14px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.links a.github{
+    background:palevioletred;
+}
+
+.links a:hover{
+    opacity:0.85;
+    transform:scale(1.05);
+}
+
+@media (max-width:1024px){
+    .cards{
+        grid-template-columns: repeat(2, 1fr);
+        padding:0 40px 70px;
+    }
+}
+
+@media (max-width:600px){
+    .cards{
+        grid-template-columns: 1fr;
+        padding:0 20px 60px;
+    }
+
+    .header{
+        flex-direction:column;
+        gap:10px;
+    }
+}
+
+.card img{
+    width:100%;
+    height:160px;
+    object-fit:cover;
+    border-radius:14px;
+    margin-bottom:16px;
+    transition:0.3s ease;
+}
+
+.card:hover img{
+    transform:scale(1.05);
+}
+</style>
+</head>
+<body>
+<header class="header">
+    <div class="logo">Chomphunut</div>
+    <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="education.html">Education</a>
+        <a href="work.html">Work</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="section-title">
+    <h1>Work</h1>
+    <div class="line"></div>
+</div>
+
+<div class="cards">
+
+   <div class="card">
+    <img src="work1.png" alt="Week 1 HTML">
+
+    <span>Week 1</span>
+    <h3>HTML</h3>
+    <h4>Level: Beginner</h4>
+
+    <div class="links">
+        <a href="https://chompoo26.github.io/Week01/" target="_blank">Output</a>
+        <a class="github" href="https://github.com/chompoo26/Week01.git" target="_blank">Source code </a>
+    </div>
+</div>
+
+    <div class="card">
+    <img src="work2.png" alt="Week 1 HTML">
+
+    <span>Week 2</span>
+    <h3>CSS</h3>
+    <h4>Level: Beginner</h4>
+
+    <div class="links">
+        <a href="https://chompoo26.github.io/Week02/" target="_blank">Output</a>
+        <a class="github" href="https://github.com/chompoo26/Week02.git" target="_blank">Source code </a>
+    </div>
+</div>
+
+    <div class="card">
+    <img src="work3.png" alt="Week 1 HTML">
+
+    <span>Week 3</span>
+    <h3>CSS</h3>
+    <h4>Level: Beginner</h4>
+
+    <div class="links">
+        <a href="https://chompoo26.github.io/Week03/" target="_blank">Output</a>
+        <a class="github" href="https://github.com/chompoo26/Week03.git" target="_blank">Source code </a>
+    </div>
+</div>
+
+    <div class="card">
+    <img src="work4.png" alt="Week 1 HTML">
+
+    <span>Week 4</span>
+    <h3>HTML</h3>
+    <h4>Level: Beginner</h4>
+
+    <div class="links">
+        <a href="https://chompoo26.github.io/Week04/" target="_blank">Output</a>
+        <a class="github" href="https://github.com/chompoo26/Week04.git" target="_blank">Source code </a>
+    </div>
+</div>
+
+  <div class="card">
+    <img src="work5.png" alt="Week 1 HTML">
+
+    <span>Week 5</span>
+    <h3>CSS</h3>
+    <h4>Level: Beginner</h4>
+
+    <div class="links">
+        <a href="https://chompoo26.github.io/Week05/" target="_blank">Output</a>
+        <a class="github" href="https://github.com/chompoo26/Week05.git" target="_blank">Source code </a>
+    </div>
+</div>
+
+   <div class="card">
+    <img src="work6.png" alt="Week 1 HTML">
+
+    <span>Week 6</span>
+    <h3>HTML</h3>
+    <h4>Level: Beginner</h4>
+
+    <div class="links">
+        <a href="https://chompoo26.github.io/Week06/" target="_blank">Output</a>
+        <a class="github" href="https://github.com/chompoo26/Week06.git" target="_blank">Source code </a>
+    </div>
+</div>
+
+  <div class="card">
+    <img src="work7.png" alt="Week 1 HTML">
+
+    <span>Week 7</span>
+    <h3>HTML</h3>
+    <h4>Level: Beginner</h4>
+
+    <div class="links">
+        <a href="https://chompoo26.github.io/Week07/" target="_blank">Output</a>
+        <a class="github" href="https://github.com/chompoo26/Week07.git" target="_blank">Source code </a>
+    </div>
+</div>
+
+  <div class="card">
+    <img src="work8.png" alt="Week 1 HTML">
+
+    <span>Week 8</span>
+    <h3>css</h3>
+    <h4>Level: Beginner</h4>
+
+    <div class="links">
+        <a href="https://chompoo26.github.io/Week08/" target="_blank">Output</a>
+        <a class="github" href="https://github.com/chompoo26/Week08.git" target="_blank">Source code </a>
+    </div>
+</div>
+
+</div>
+
+</body>
+</html>
